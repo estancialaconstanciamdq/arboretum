@@ -321,6 +321,7 @@ Agradecemos a las instituciones que apoyan y acompañan el desarrollo del arbore
 <div style="display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:2rem 3rem; margin:1.2rem 0 .5rem;">
   <img src="fotos/rotary_mdp_sud.png" alt="Rotary Club Mar del Plata Sud" style="height:82px; width:auto;" loading="lazy">
   <img src="fotos/embassy_of_australia_argentina.png" alt="Embajada de Australia en Argentina" style="height:62px; width:auto;" loading="lazy">
+  <img src="fotos/logo_fac_exactas.png" alt="Facultad de Ciencias Exactas" style="height:62px; width:auto;" loading="lazy">
 </div>
 ```
 
