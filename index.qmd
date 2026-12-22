@@ -115,6 +115,14 @@ Un arboretum (o arboreto) es una colección de árboles y plantas leñosas, **vi
 Visitas guiadas, talleres y experiencias en el arboretum. Reservá tu lugar con anticipación — los cupos son limitados.
 :::
 
+```{=html}
+<div style="max-width:720px;margin:.2rem auto 1.3rem;background:#fff;border:1px solid #e5e2d8;border-left:5px solid #1E4A38;border-radius:14px;padding:16px 20px;box-shadow:0 3px 12px rgba(0,0,0,.05);">
+  <div style="font-weight:700;color:#1E4A38;font-size:1.08rem;margin-bottom:5px;"><i class="bi bi-mortarboard"></i> Visitas educativas 2027</div>
+  <p style="margin:0;color:#4a4f49;line-height:1.5;">Las <b>visitas educativas</b> para escuelas y grupos se realizan en dos temporadas: <b>abril&ndash;mayo</b> y <b>octubre&ndash;noviembre</b>. Coordiná tu visita con anticipación; los cupos son limitados.</p>
+  <p style="margin:.6rem 0 0;"><a href="visitas_escolares.qmd" style="color:#1E4A38;font-weight:600;text-decoration:none;">Ver visitas educativas &rarr;</a></p>
+</div>
+```
+
 ```{r}
 #| label: agenda
 #| results: asis
